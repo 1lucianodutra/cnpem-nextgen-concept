@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+/* Configuração do Tema direto no CSS (Novo padrão v4) */
+@theme {
+  --color-background: 248 250 252; /* Slate 50 */
+  --color-foreground: 15 23 42;    /* Slate 900 */
+  --color-primary: 37 99 235;      /* Blue 600 */
+  
+  /* Fonte padrão */
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Estilos Globais */
+:root {
+  --background: 248 250 252;
+  --foreground: 15 23 42;
+}
+
+body {
+  background-color: rgb(var(--background));
+  color: rgb(var(--foreground));
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Utilitário Glass (Mantenha, pois usamos no componente) */
+.glass-panel {
+  background: rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
